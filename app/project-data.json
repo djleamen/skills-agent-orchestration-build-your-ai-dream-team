@@ -1,0 +1,50 @@
+{
+  "projects": [
+    {
+      "name": "Docs Site Refresh",
+      "owner": "Priya Nair",
+      "status": "On Track",
+      "recentActivity": "2026-12-18 — Merged accessibility fixes for the navigation menu",
+      "priority": "Medium",
+      "summary": "Updating the contributor docs with clearer navigation and examples."
+    },
+    {
+      "name": "Mobile Onboarding Flow",
+      "owner": "Carlos Mendes",
+      "status": "At Risk",
+      "recentActivity": "2026-12-17 — Usability test found confusing sign-up step",
+      "priority": "High",
+      "summary": "Redesign of the first-run experience; the sign-up step needs rework."
+    },
+    {
+      "name": "Payments API Migration",
+      "owner": "Aisha Okafor",
+      "status": "Blocked",
+      "recentActivity": "2026-12-15 — Waiting on vendor sandbox credentials",
+      "priority": "High"
+    },
+    {
+      "name": "Community Newsletter",
+      "owner": "Jonas Weber",
+      "status": "Completed",
+      "recentActivity": "2026-12-12 — Published the December issue to 4,200 subscribers",
+      "priority": "Low",
+      "summary": "Monthly update for contributors and users."
+    },
+    {
+      "name": "Internal Analytics Dashboard",
+      "owner": "Mei-Ling Zhang",
+      "status": "On Track",
+      "recentActivity": "2026-12-19 — Added weekly active contributor chart",
+      "priority": "Low"
+    },
+    {
+      "name": "Cross-Team Release Coordination and Long-Term Infrastructure Modernisation Programme",
+      "owner": "Bartholomew Featherstonehaugh-Ramanathan",
+      "status": "At Risk",
+      "recentActivity": "2026-12-16 — Reviewed the dependency map across platform, security, documentation, and support teams and identified several overlapping milestones that need to be re-sequenced before the January freeze",
+      "priority": "Medium",
+      "summary": "A long-running effort to align release schedules, retire legacy build tooling, and move shared services to the new infrastructure, with many dependencies between teams that need regular check-ins."
+    }
+  ]
+}
